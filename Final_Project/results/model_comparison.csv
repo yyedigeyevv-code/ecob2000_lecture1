@@ -1,0 +1,5 @@
+"Model","Observations","R_squared"
+"Model 1: Education",3694362,0.0933526263320918
+"Model 2: + Age",3694362,0.11439710019175
+"Model 3: + Demographics",3694362,0.159711819715911
+"Model 4: + Year Interactions",3694362,0.15983997849301
